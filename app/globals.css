@@ -1,0 +1,21 @@
+body {
+  background: radial-gradient(circle at top, #0b1020, #05070d);
+  color: white;
+  font-family: system-ui;
+}
+
+.glass {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(25px);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.hoverLift {
+  transition: 0.3s;
+}
+
+.hoverLift:hover {
+  transform: translateY(-10px) scale(1.02);
+}
